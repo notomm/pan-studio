@@ -8,7 +8,7 @@
 12 effects, 6 amps, 28 ready-made looks, and 14 packs of recorded instruments.
 
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0--or--later-5cbf60?style=flat-square)](LICENSE)
-![Version](https://img.shields.io/badge/version-1.3.0-5cbf60?style=flat-square)
+![Version](https://img.shields.io/badge/version-1.3.1-5cbf60?style=flat-square)
 ![For Pan](https://img.shields.io/badge/for-Pan%201.0.0--beta.2%20or%20newer-555?style=flat-square)
 ![Languages](https://img.shields.io/badge/languages-English%20·%20Italiano-555?style=flat-square)
 
@@ -19,6 +19,11 @@
 <img src="docs/img/preview.webp" alt="Pan Studio: its instruments in the Mixer, and its pedals">
 
 </div>
+
+## Video
+
+https://github.com/user-attachments/assets/54a2146f-4570-4468-93f3-3ad7980a2043
+
 
 <br>
 
