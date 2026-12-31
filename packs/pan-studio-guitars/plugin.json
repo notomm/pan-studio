@@ -1,0 +1,18 @@
+{
+  "id": "pan-studio-guitars",
+  "name": "Studio Guitars",
+  "version": "1.3.1",
+  "description": "Velocity-sensitive electric, archtop and bass guitars with round-robins. Made to go through the Pan Studio amps. Works offline.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later AND CC0-1.0",
+  "main": "main.js",
+  "apps": [
+    "pan"
+  ],
+  "repository": "notomm/pan-studio",
+  "min_app_version": "1.0.0-beta.2",
+  "languages": [
+    "en",
+    "it"
+  ]
+}

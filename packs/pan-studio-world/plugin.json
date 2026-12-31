@@ -1,0 +1,18 @@
+{
+  "id": "pan-studio-world",
+  "name": "Studio World",
+  "version": "1.0.0",
+  "description": "Saxophones, recorders, ocarinas, harmonicas, didgeridoo, thumb pianos, balafon, harps, dan tranh, psaltery and glass. Works offline.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later AND CC0-1.0",
+  "main": "main.js",
+  "apps": [
+    "pan"
+  ],
+  "repository": "notomm/pan-studio",
+  "min_app_version": "1.0.0-beta.2",
+  "languages": [
+    "en",
+    "it"
+  ]
+}

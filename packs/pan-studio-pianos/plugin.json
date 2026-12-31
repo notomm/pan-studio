@@ -1,0 +1,18 @@
+{
+  "id": "pan-studio-pianos",
+  "name": "Studio Pianos and Organs",
+  "version": "1.0.0",
+  "description": "A grand piano, two upright pianos and a Renaissance organ with its pedals. Works offline.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later AND CC0-1.0",
+  "main": "main.js",
+  "apps": [
+    "pan"
+  ],
+  "repository": "notomm/pan-studio",
+  "min_app_version": "1.0.0-beta.2",
+  "languages": [
+    "en",
+    "it"
+  ]
+}

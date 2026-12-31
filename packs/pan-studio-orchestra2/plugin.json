@@ -1,0 +1,18 @@
+{
+  "id": "pan-studio-orchestra2",
+  "name": "Studio Orchestra 2",
+  "version": "1.0.0",
+  "description": "Tremolo strings, separate violin, viola, cello and double bass sections, full strings and choir. Works offline.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later AND CC0-1.0 AND MIT",
+  "main": "main.js",
+  "apps": [
+    "pan"
+  ],
+  "repository": "notomm/pan-studio",
+  "min_app_version": "1.0.0-beta.2",
+  "languages": [
+    "en",
+    "it"
+  ]
+}

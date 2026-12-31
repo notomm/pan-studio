@@ -1,0 +1,18 @@
+{
+  "id": "pan-studio-gm",
+  "name": "Studio General MIDI",
+  "version": "1.0.0",
+  "description": "Instruments the other packs don’t have, from the MuseScore General soundfont: more guitars, basses, organs, accordions, saxophones and plucked strings of the world. Works offline.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later AND MIT",
+  "main": "main.js",
+  "apps": [
+    "pan"
+  ],
+  "repository": "notomm/pan-studio",
+  "min_app_version": "1.0.0-beta.2",
+  "languages": [
+    "en",
+    "it"
+  ]
+}

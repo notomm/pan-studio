@@ -1,0 +1,18 @@
+{
+  "id": "pan-studio-drums2",
+  "name": "Studio Drums 2",
+  "version": "1.0.0",
+  "description": "A small acoustic kit, a complete set of world percussion on General MIDI keys, hand drums, orchestral percussion and marching snares. Works offline.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later AND CC0-1.0",
+  "main": "main.js",
+  "apps": [
+    "pan"
+  ],
+  "repository": "notomm/pan-studio",
+  "min_app_version": "1.0.0-beta.2",
+  "languages": [
+    "en",
+    "it"
+  ]
+}

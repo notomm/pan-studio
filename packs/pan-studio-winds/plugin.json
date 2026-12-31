@@ -1,0 +1,18 @@
+{
+  "id": "pan-studio-winds",
+  "name": "Studio Winds and Bells",
+  "version": "1.0.0",
+  "description": "Oboe, flute, piccolo, muted trumpets and horn, trombone, brass section, staccato winds and brass, timpani roll, xylophone, vibraphone and bells. Works offline.",
+  "author": "The Kitchen Suite contributors",
+  "license": "GPL-3.0-or-later AND CC0-1.0 AND MIT",
+  "main": "main.js",
+  "apps": [
+    "pan"
+  ],
+  "repository": "notomm/pan-studio",
+  "min_app_version": "1.0.0-beta.2",
+  "languages": [
+    "en",
+    "it"
+  ]
+}
