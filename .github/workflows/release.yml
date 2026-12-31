@@ -21,10 +21,10 @@ jobs:
 
       - name: Build the zips
         run: |
-          node build.mjs && git diff --exit-code main.js
-          mkdir -p dist && zip -q -r -X dist/pan-studio.zip plugin.json main.js README.md LICENSE docs/img
+          cd plugin && node build.mjs && git diff --exit-code main.js
+          cp -r ../LICENSE ../README.md ../docs . && mkdir -p ../dist && zip -q -r -X ../dist/pan-studio.zip plugin.json main.js README.md LICENSE docs/img
           for p in packs/*; do
-            n=$(basename "$p"); cp "built/$n/main.js" "$p/main.js"
+            n=$(basename "$p"); cp "../built/$n/main.js" "$p/main.js"
             grep -q "\"version\":\"$(jq -r .version "$p/plugin.json")\"" <(head -c 3000 "$p/main.js") || { echo "::error::$n: plugin.json and main.js have different versions"; exit 1; }
             (cd "$p" && zip -q -r -X "$GITHUB_WORKSPACE/dist/$n.zip" .)
           done
@@ -33,7 +33,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          V=$(jq -r .version plugin.json)
+          V=$(jq -r .version plugin/plugin.json)
           sha256sum dist/*.zip | tee -a "$GITHUB_STEP_SUMMARY"
-          if gh release view "v$V" > /dev/null 2>&1; then echo "::error::Version $V is already released. Raise it in plugin.json first."; exit 1; fi
+          if gh release view "v$V" > /dev/null 2>&1; then echo "::error::Version $V is already released. Raise it in plugin/plugin.json first."; exit 1; fi
           gh release create "v$V" dist/*.zip --target "$GITHUB_SHA" --title "Pan Studio $V" --notes-file .github/release-notes.md

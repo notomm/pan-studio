@@ -33,20 +33,20 @@ Install only what you want: each plug-in works without the others, and everythin
 | Plug-in | What it adds |
 |---|---|
 | **Pan Studio** | 12 effects, 6 amps with cabinets, 28 ready-made looks (rigs, vocal, drums, mastering) |
-| [**Studio Keys**](packs/pan-studio-keys) | Concert grand, felt piano, 3 electric pianos, harpsichord, 2 pipe organ stops |
-| [**Studio Guitars**](packs/pan-studio-guitars) | Electric guitar (single and double-tracked), archtop (acoustic, strummed, DI), finger bass |
-| [**Studio Drums**](packs/pan-studio-drums) | Studio kit (also with a big room), jazz kit, vintage 70s kit (General MIDI keys) |
-| [**Studio Orchestra**](packs/pan-studio-orchestra) | Strings (long, cinematic, pizzicato, spiccato), solo violin, brass, woodwinds, harp, timpani, mallets |
-| [**Studio Keys 2**](packs/pan-studio-keys2) | Rhodes electric piano, three harpsichords and FM keyboards |
-| [**Studio Guitars 2**](packs/pan-studio-guitars2) | Steel-string acoustic guitar, a second clean electric guitar, a deep bass and a strumstick. The electric ones are made to go through the Pan Studio amps |
-| [**Studio Drums 2**](packs/pan-studio-drums2) | A small acoustic kit, a complete set of world percussion on General MIDI keys, hand drums, orchestral percussion and marching snares |
-| [**Studio Orchestra 2**](packs/pan-studio-orchestra2) | Tremolo strings, separate violin, viola, cello and double bass sections, full strings and choir |
-| [**Studio World**](packs/pan-studio-world) | Saxophones, recorders, ocarinas, harmonicas, didgeridoo, thumb pianos, balafon, harps, dan tranh, psaltery and glass |
-| [**Studio Sounds**](packs/pan-studio-sounds) | The Sonic Pi samples: electronic kicks, snares, hats, tabla, glitches, robots, loops, basses and pads |
-| [**Studio General MIDI**](packs/pan-studio-gm) | Instruments the other packs don’t have, from the MuseScore General soundfont: more guitars, basses, organs, accordions, saxophones and plucked strings of the world |
-| [**Studio Pianos and Organs**](packs/pan-studio-pianos) | A grand piano, two upright pianos and a Renaissance organ with its pedals |
-| [**Studio Winds and Bells**](packs/pan-studio-winds) | Oboe, flute, piccolo, muted trumpets and horn, trombone, brass section, staccato winds and brass, timpani roll, xylophone, vibraphone and bells |
-| [**Studio Synths**](packs/pan-studio-synths) | Synth leads, pads, basses, strings, brass and voices from the MuseScore General soundfont |
+| [**Studio Keys**](plugin/packs/pan-studio-keys) | Concert grand, felt piano, 3 electric pianos, harpsichord, 2 pipe organ stops |
+| [**Studio Guitars**](plugin/packs/pan-studio-guitars) | Electric guitar (single and double-tracked), archtop (acoustic, strummed, DI), finger bass |
+| [**Studio Drums**](plugin/packs/pan-studio-drums) | Studio kit (also with a big room), jazz kit, vintage 70s kit (General MIDI keys) |
+| [**Studio Orchestra**](plugin/packs/pan-studio-orchestra) | Strings (long, cinematic, pizzicato, spiccato), solo violin, brass, woodwinds, harp, timpani, mallets |
+| [**Studio Keys 2**](plugin/packs/pan-studio-keys2) | Rhodes electric piano, three harpsichords and FM keyboards |
+| [**Studio Guitars 2**](plugin/packs/pan-studio-guitars2) | Steel-string acoustic guitar, a second clean electric guitar, a deep bass and a strumstick. The electric ones are made to go through the Pan Studio amps |
+| [**Studio Drums 2**](plugin/packs/pan-studio-drums2) | A small acoustic kit, a complete set of world percussion on General MIDI keys, hand drums, orchestral percussion and marching snares |
+| [**Studio Orchestra 2**](plugin/packs/pan-studio-orchestra2) | Tremolo strings, separate violin, viola, cello and double bass sections, full strings and choir |
+| [**Studio World**](plugin/packs/pan-studio-world) | Saxophones, recorders, ocarinas, harmonicas, didgeridoo, thumb pianos, balafon, harps, dan tranh, psaltery and glass |
+| [**Studio Sounds**](plugin/packs/pan-studio-sounds) | The Sonic Pi samples: electronic kicks, snares, hats, tabla, glitches, robots, loops, basses and pads |
+| [**Studio General MIDI**](plugin/packs/pan-studio-gm) | Instruments the other packs don’t have, from the MuseScore General soundfont: more guitars, basses, organs, accordions, saxophones and plucked strings of the world |
+| [**Studio Pianos and Organs**](plugin/packs/pan-studio-pianos) | A grand piano, two upright pianos and a Renaissance organ with its pedals |
+| [**Studio Winds and Bells**](plugin/packs/pan-studio-winds) | Oboe, flute, piccolo, muted trumpets and horn, trombone, brass section, staccato winds and brass, timpani roll, xylophone, vibraphone and bells |
+| [**Studio Synths**](plugin/packs/pan-studio-synths) | Synth leads, pads, basses, strings, brass and voices from the MuseScore General soundfont |
 
 | Drums | Guitar |
 |---|---|
@@ -115,6 +115,8 @@ The player chooses strings and frets by itself (the window shows them) and one s
 The recordings come from free libraries: CC0, CC BY and MIT. Each pack lists its authors, licenses and changes in its `THIRD_PARTY.md`. Music made with them needs no credit.
 
 ## Changing things
+
+The code is in [`plugin/`](plugin): run the commands from there.
 
 - `src/` → `node build.mjs` writes `main.js` (Pan installs a single file per plug-in).
 - `sampler/` is the player and the instrument window in every pack, and `tools/specs.py` and `tools/specs2.py` say which recordings go in each one. To rebuild (needs git, ffmpeg with libopus, numpy and scipy, and pyfluidsynth for some packs; it downloads the recordings and takes a while): `python tools/build_pack.py <sources folder> <output folder> [keys guitars …]`, then `node tools/assemble.mjs <output folder>`.
