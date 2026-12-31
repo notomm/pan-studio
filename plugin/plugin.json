@@ -1,7 +1,7 @@
 {
   "id": "pan-studio",
   "name": "Pan Studio",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Studio effects for mixing and guitar: compressor, limiter, EQ, saturation, exciter, clip distortion, bitcrusher, delay, reverb, six amps with cabinets, drive and modulation pedals, and ready-made rigs. Exported audio includes them.",
   "author": "The Kitchen Suite contributors",
   "license": "GPL-3.0-or-later",
