@@ -16,7 +16,7 @@
 
 <br>
 
-<img src="docs/img/amp.jpg" alt="Studio Amp: six amps, five cabinets and a microphone you can move">
+<img src="docs/img/preview.webp" alt="Pan Studio: its instruments in the Mixer, and its pedals">
 
 </div>
 
